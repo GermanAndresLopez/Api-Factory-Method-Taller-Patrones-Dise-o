@@ -1,0 +1,12 @@
+POST http://localhost:3000/aprovisionar
+Content-Type: application/json
+
+{
+  "provider": "aws",
+  "spec": {
+    "instancia": "t2.micro",
+    "region": "us-east-1",
+    "vpc": true,
+    "ami": "ami-123456"
+  }
+}
